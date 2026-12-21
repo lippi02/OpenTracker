@@ -1,7 +1,7 @@
 *Rebranded the main app as OpenTracker. I'm thinking if the backend's and OpenTag tracker device's updates should be carried out in a different repository*
 
 # OpenTracker
-This is my project of creating and developing an ecosystem free tracking system and an opensource bluetooth tracker. It is developed on a seed studio XIAO-nRF52840 board. I don't know if it works on any other, I didn't have time and money to test it. I would appreciate if you tested it, you send me a feedback of your results.\
+This is my project of creating and developing an ecosystem free tracking system and an opensource bluetooth tracker. It is developed on a seed studio XIAO-nRF52840 board. I don't know if it works on any other, I didn't have time and money to test it. I would appreciate if you tested it, you send me a feedback of your results.
 
 Same goes for browsers. Other than the tracker everything else works as intended in every browser. Chromium browsers will 100% work, but I don't know what workaround you need for it in other browsers. Firefox works, but cannot connect the tracker to your device
 
