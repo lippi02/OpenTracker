@@ -14,7 +14,7 @@ If you want to host it yourself, it is an option too and it's detailed below Hos
  4. Install Seeed nRF52 Boards by Seeed Studio
  5. Connect your board to your PC and Upload the code
  6. Open Google Chrome
- 7. Go to: chrome://flags/#enable-experimental-web-platform-features and Enable it.\
+ 7. Go to: chrome://flags/#enable-experimental-web-platform-features and Enable it.
  8. Create an account
  9. Connect to your bluetooth tracker
  10. Add your devices, that you want to track
